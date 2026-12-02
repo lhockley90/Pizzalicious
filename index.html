@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pizza-Liciouss Pwllheli</title>
+<!-- Pitch preview: keeps it off Google until the owner signs off. Delete this line at launch. -->
+<meta name="robots" content="noindex">
+<meta name="description" content="Pizza-Liciouss, 4 Lower Cardiff Road, Pwllheli. Pizzas, burgers and desserts delivered to your door. Order online or join the Slice Club for members-only offers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Pizza-Liciouss","servesCuisine":["Pizza","Burgers","Desserts"],"telephone":"+441758646332","address":{"@type":"PostalAddress","streetAddress":"4 Lower Cardiff Road","addressLocality":"Pwllheli","postalCode":"LL53 5BY","addressCountry":"GB"},"url":"https://pizza-liciousspwllheli.co.uk"}</script>
+<style>
+/* VOICE occasion: a local takeaway's own site, bold, sleek and exact
+   IDEA the pizza box lid and the loyalty card from the shop counter
+   PICTURE a huge top-down pizza bleeding off the hero, one slice pulling free with cheese strands
+   COLOUR tomato red field, oven-char charcoal, mozzarella gold card, basil green only for confirmations
+   TYPE Archivo expanded 900 for display, Archivo 400 for text
+   LAYOUT laptop: name and actions left, pizza cropped off the right edge; phone: name, pizza, actions */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#140b09);--ink:light-dark(#1d1210,#fbeee6);--mute:light-dark(#6e5952,#c4ada3);--line:light-dark(#ecdcd5,#3b2721);--surf:light-dark(#fcf3ef,#1e120f);--focus:light-dark(#1d1210,#ffc94d);--red:#d4251c;--red2:#9f170f;--char:#1d110e;--char2:#2b1a15;--gold:#ffc94d;--basil:#3aa152}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{margin:0;font-stretch:118%;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(46px,7.6vw,92px);font-weight:900}
+h2{font-size:clamp(32px,4.2vw,46px);font-weight:850}
+h3{font-size:17px;font-weight:800}
+p{margin:0}
+.small,.note{font-size:14px}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:999px;font:inherit;font-weight:800;font-stretch:110%;text-decoration:none;border:2px solid transparent;cursor:pointer;white-space:nowrap;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+a:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.btn-w{background:#fff;color:var(--red)}
+.btn-o{border-color:#fff;color:#fff}
+.btn-o:hover{background:rgba(255,255,255,.12)}
+.btn-r{background:var(--red);color:#fff}
+.btn-r:hover{background:var(--red2)}
+.btn-line{border-color:var(--ink);color:var(--ink)}
+.nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);background:var(--red);color:#fff;--focus:#ffc94d}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:900;font-stretch:120%;font-size:17px;text-decoration:none;white-space:nowrap}
+.brand svg{width:30px;height:30px;flex:none}
+.links{display:flex;gap:22px;margin-left:auto}
+.links a{text-decoration:none;font-weight:600}
+.links a:hover{text-decoration:underline;text-underline-offset:5px}
+.nav .btn{min-height:44px;padding:0 18px}
+.hero{background:var(--red);color:#fff;overflow:clip;padding-top:clamp(20px,3vw,40px);padding-bottom:0;--focus:#ffc94d}
+.hgrid{max-width:1240px;margin-inline:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);grid-template-areas:"t p" "c p";column-gap:clamp(16px,3vw,48px)}
+.htext{grid-area:t;align-self:end;padding-top:clamp(12px,4vw,64px)}
+.htext h1 span{display:block;font-size:clamp(32px,4.2vw,46px);font-weight:500;font-stretch:112%;margin-top:8px}
+.lede{margin-top:22px;max-width:36ch}
+.hpic{grid-area:p;position:relative;min-height:clamp(360px,46vw,620px)}
+.hpic svg{position:absolute;left:-2%;top:3%;width:128%;height:128%}
+.hcta{grid-area:c;padding-block:28px clamp(40px,5vw,72px)}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.facts{list-style:none;padding:0;margin:28px 0 0;display:flex;flex-wrap:wrap;gap:10px 22px;font-size:14px;font-weight:600}
+.facts li{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.facts svg{width:18px;height:18px;flex:none}
+.slice{animation:pull 1.1s .5s cubic-bezier(.2,.8,.2,1) both}
+.str{animation:show .5s 1.2s both}
+@keyframes pull{from{transform:translate(0,0)}to{transform:translate(-40px,40px)}}
+@keyframes show{from{opacity:0}to{opacity:1}}
+.mhead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 24px}
+.note{color:var(--mute);margin-top:12px}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:28px}
+.mcard{background:var(--surf);border:1px solid var(--line);border-radius:22px;padding:22px}
+.mcard svg{width:64px;height:64px;display:block;margin-bottom:14px}
+.mcard ul{list-style:none;padding:0;margin:10px 0 0;color:var(--mute)}
+.mcard li{padding:7px 0;border-top:1px solid var(--line)}
+.club{background:var(--char);color:#fbeee6;--focus:#ffc94d}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.cl>p{margin-top:14px;color:#e2cbc0;max-width:44ch}
+.memb{margin-top:28px;max-width:440px;aspect-ratio:1.6;border-radius:22px;padding:22px 24px;background:linear-gradient(135deg,#ffd76e,#f4ad2f);color:var(--char);display:flex;flex-direction:column;justify-content:space-between;box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 18px 40px -18px rgba(0,0,0,.6)}
+.memb .top{display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:900;font-stretch:118%;font-size:14px}
+.memb .top span{display:inline-flex;align-items:center;gap:8px}
+.memb .top svg{width:24px;height:24px}
+.memb .bot{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.memb .nm{font-size:clamp(32px,4.2vw,46px);font-weight:900;font-stretch:118%;line-height:1;letter-spacing:-.02em;overflow-wrap:anywhere}
+.memb .since{font-size:14px;font-weight:600;margin-top:6px}
+.memb .bot svg{width:clamp(64px,9vw,96px);height:auto;flex:none}
+.perks{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px}
+.perks li{display:flex;gap:12px;align-items:flex-start;color:#e2cbc0}
+.perks b{color:#fff}
+.perks svg{width:26px;height:26px;flex:none}
+.panel{background:var(--char2);border:1px solid #42291f;border-radius:24px;padding:clamp(20px,3vw,32px)}
+.fld{display:grid;gap:6px;margin-top:16px}
+.lab{font-weight:700;font-size:14px;color:#f3e1d8}
+.opt{font-weight:400;color:#bfa59a}
+.panel input[type=text],.panel input[type=email],.panel input[type=tel],.panel select{width:100%;min-height:50px;padding:0 14px;border-radius:12px;border:1.5px solid #4a3027;background:#160c0a;color:#fff;font:16px Archivo,system-ui,sans-serif}
+.panel input::placeholder{color:#8f766c}
+.panel [aria-invalid=true]{border-color:#ff8a7a}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #4a3027;cursor:pointer;font-size:14px;font-weight:700}
+.chip input:checked+span{background:var(--gold);border-color:var(--gold);color:var(--char)}
+.chip input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+.tick{display:flex;gap:12px;align-items:flex-start;margin-top:22px;font-size:14px;color:#f3e1d8;cursor:pointer}
+.tick input{width:22px;height:22px;margin:0;flex:none;accent-color:var(--gold)}
+.panel details{margin-top:12px;font-size:14px;color:#c8afa4}
+.panel summary{cursor:pointer;font-weight:700;color:#f3e1d8;padding:6px 0}
+.panel details p{margin-top:6px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.err{color:#ffb4a8;font-size:14px;font-weight:700;margin-top:14px}
+.err:empty{display:none}
+.join{width:100%;margin-top:20px;background:var(--gold);color:var(--char);min-height:54px}
+.join:hover{background:#ffd76e}
+.join[disabled]{opacity:.6;cursor:progress}
+.done svg{width:56px;height:56px}
+.done h3{font-size:clamp(32px,4.2vw,46px);font-weight:850;margin-top:16px}
+.done p{margin-top:12px;color:#e2cbc0}
+.done .btn{margin-top:22px}
+.pv{padding:10px 12px;border-radius:12px;background:#3a241c;color:#ffd9a6;font-size:14px}
+.find{background:var(--surf)}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:stretch}
+.addr{font-size:clamp(32px,4.2vw,46px);font-weight:850;font-stretch:118%;line-height:1.05;letter-spacing:-.02em;margin-top:18px;color:var(--red)}
+.fl>p:not(.addr){margin-top:14px;color:var(--mute);max-width:46ch}
+.fl .acts{margin-top:24px}
+.ocard{background:var(--red);color:#fff;border-radius:24px;padding:clamp(22px,3vw,34px);display:flex;flex-direction:column;justify-content:space-between;gap:16px;--focus:#ffc94d}
+.ocard h3{font-size:clamp(32px,4.2vw,46px);font-weight:850}
+.ocard .btn{align-self:flex-start}
+.foot{background:var(--char);color:#e2cbc0;--focus:#ffc94d}
+.fwrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-start}
+.foot .brand{color:#fff}
+.foot p{margin-top:10px;font-size:14px}
+.foot nav{display:flex;gap:18px;flex-wrap:wrap}
+.foot nav a{text-decoration:none;font-weight:700;color:#fff;min-height:44px;display:inline-flex;align-items:center}
+.mbar{display:none}
+@media(max-width:760px){.hgrid{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "p" "c"}.hpic{min-height:320px;margin-top:8px}.hpic svg{left:-14%;top:-4%;width:128%;height:118%}.cgrid,.fgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.links{display:none}.nav .btn{margin-left:auto}.mbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line)}.mbar .btn-r{flex:1}body{padding-bottom:76px}.two{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.slice{animation:none;transform:translate(-40px,40px)}.str{animation:none}.btn{transition:none}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Pizza-Liciouss home"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#fff"/><path d="M9 11Q16 6 23 11L16 26Z" fill="#ffc94d"/><path d="M9 11Q16 6 23 11" stroke="#e39a45" stroke-width="2.5" fill="none" stroke-linecap="round"/><circle cx="14" cy="14" r="1.8" fill="#d4251c"/><circle cx="18.5" cy="16" r="1.8" fill="#d4251c"/><circle cx="16" cy="20.5" r="1.5" fill="#d4251c"/></svg>Pizza-Liciouss</a>
+  <nav class="links" aria-label="Main"><a href="#menu">Menu</a><a href="#club">Slice Club</a><a href="#find">Find us</a></nav>
+  <a class="btn btn-w order" href="https://pizza-liciousspwllheli.co.uk/order-now">Order now</a>
+</header>
+
+<main>
+<section class="hero band" id="top">
+  <div class="hgrid">
+    <div class="htext">
+      <h1>Pizza-Liciouss<span>Pwllheli</span></h1>
+      <p class="lede">Croeso! Hot pizzas, stacked burgers and desserts from our kitchen on Lower Cardiff Road, delivered to your door.</p>
+    </div>
+    <div class="hpic">
+      <svg viewBox="0 0 600 600" preserveAspectRatio="xMidYMid meet" role="img" aria-label="A pepperoni and basil pizza with one slice pulled away">
+        <defs>
+          <radialGradient id="cg"><stop offset=".78" stop-color="#f3bd6a"/><stop offset=".92" stop-color="#dc8f40"/><stop offset="1" stop-color="#a95a22"/></radialGradient>
+          <radialGradient id="pg" cx=".4" cy=".35"><stop offset="0" stop-color="#d8392a"/><stop offset="1" stop-color="#9e1c14"/></radialGradient>
+          <clipPath id="rest"><path clip-rule="evenodd" d="M-60-60H660V660H-60Z M300 300L196.7 549.5L109.1 490.9L50.5 403.3Z"/></clipPath>
+          <clipPath id="wedge"><path d="M300 300L196.7 549.5L109.1 490.9L50.5 403.3Z"/></clipPath>
+          <g id="pz">
+            <circle cx="312" cy="316" r="252" fill="#000" opacity=".4"/>
+            <circle cx="300" cy="300" r="252" fill="url(#cg)"/>
+            <g id="burn"></g>
+            <path d="M70.7 216.6A244 244 0 0 1 257.6 59.7" fill="none" stroke="#ffeec8" stroke-opacity=".75" stroke-width="6" stroke-linecap="round"/>
+            <circle cx="300" cy="300" r="216" fill="url(#pg)"/>
+            <g id="tops"></g>
+            <path d="M300 300L532.8 396.4M300 300L396.4 532.8M300 300L203.6 532.8M300 300L67.2 396.4M300 300L67.2 203.6M300 300L203.6 67.2M300 300L396.4 67.2M300 300L532.8 203.6" stroke="#6e280a" stroke-opacity=".35" stroke-width="2"/>
+          </g>
+        </defs>
+        <circle cx="318" cy="324" r="284" fill="#6d0b06" opacity=".45"/>
+        <circle cx="300" cy="300" r="284" fill="#1d110e"/>
+        <path d="M60 170A276 276 0 0 1 170 60" fill="none" stroke="#5a3a30" stroke-width="3" stroke-linecap="round"/>
+        <g clip-path="url(#rest)"><use href="#pz"/></g>
+        <g class="str" fill="none" stroke="#ffe0a0" stroke-linecap="round">
+          <path d="M242.6 438.6Q230 476 202.6 478.6" stroke-width="5"/>
+          <path d="M263.6 387.8Q250 424 223.6 427.8" stroke-width="4"/>
+          <path d="M161.4 357.4Q148 394 121.4 397.4" stroke-width="6"/>
+          <path d="M110.6 378.5Q98 414 70.6 418.5" stroke-width="4"/>
+        </g>
+        <g class="slice"><g clip-path="url(#wedge)"><use href="#pz"/></g></g>
+      </svg>
+    </div>
+    <div class="hcta">
+      <div class="acts">
+        <a class="btn btn-w order" href="https://pizza-liciousspwllheli.co.uk/order-now">Order online</a>
+        <a class="btn btn-o" href="#club">Join the Slice Club</a>
+      </div>
+      <ul class="facts">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="12" height="9" rx="1"/><path d="M14 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Delivered to your door</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>4 Lower Cardiff Road</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><a href="tel:01758646332">01758 646332</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="menu">
+  <div class="wrap">
+    <div class="mhead">
+      <h2>What's cooking</h2>
+      <a class="btn btn-r order" href="https://pizza-liciousspwllheli.co.uk/order-now">Full menu and live prices</a>
+    </div>
+    <p class="note">Preview: the dishes below are examples until the shop confirms its best-sellers. Prices live on the ordering page so they're always right.</p>
+    <div class="mgrid">
+      <article class="mcard">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 14Q32 2 54 14L32 60Z" fill="#e39a45"/><path d="M14 19Q32 9 50 19L32 54Z" fill="#ffd57c"/><circle cx="26" cy="24" r="4.5" fill="#c43a2a"/><circle cx="38" cy="27" r="4.5" fill="#c43a2a"/><circle cx="32" cy="38" r="4" fill="#c43a2a"/></svg>
+        <h3>Pizza</h3>
+        <ul><li>Margherita</li><li>Pepperoni</li><li>BBQ chicken</li><li>Meat feast</li><li>Veggie supreme</li></ul>
+      </article>
+      <article class="mcard">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="41" width="44" height="10" rx="5" fill="#e0a04e"/><rect x="8" y="32" width="48" height="10" rx="5" fill="#6b2f1a"/><path d="M10 31H54L49 38L43 32L37 39L31 32L25 38L19 32L14 37Z" fill="#ffc94d"/><path d="M8 29Q14 25 20 29T32 29T44 29T56 29V32H8Z" fill="#3aa152"/><path d="M9 27Q9 10 32 10Q55 10 55 27Z" fill="#f0a94f"/><g fill="#fff3d6"><ellipse cx="24" cy="17" rx="2" ry="1.2"/><ellipse cx="33" cy="15" rx="2" ry="1.2"/><ellipse cx="41" cy="19" rx="2" ry="1.2"/></g></svg>
+        <h3>Burgers</h3>
+        <ul><li>Classic cheeseburger</li><li>Double smash</li><li>Crispy chicken</li><li>Veggie burger</li></ul>
+      </article>
+      <article class="mcard">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><g fill="#ffc94d"><rect x="19" y="10" width="5" height="26" rx="2" transform="rotate(-10 21 23)"/><rect x="26" y="6" width="5" height="30" rx="2"/><rect x="33" y="8" width="5" height="28" rx="2" transform="rotate(6 35 22)"/><rect x="40" y="12" width="5" height="24" rx="2" transform="rotate(14 42 24)"/></g><path d="M15 30H49L45 58H19Z" fill="#d4251c"/><path d="M17 38H47" stroke="#fff" stroke-width="2.5"/></svg>
+        <h3>Sides</h3>
+        <ul><li>Cheesy garlic bread</li><li>Chicken wings</li><li>Loaded fries</li><li>Onion rings</li></ul>
+      </article>
+      <article class="mcard">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="33" r="23" fill="#d99a52"/><circle cx="32" cy="33" r="23" fill="none" stroke="#b97a38" stroke-width="2.5"/><g fill="#4a2516"><rect x="21" y="23" width="6" height="5" rx="2"/><rect x="36" y="20" width="5" height="5" rx="2"/><rect x="40" y="34" width="6" height="5" rx="2"/><rect x="25" y="39" width="5" height="5" rx="2"/><rect x="31" y="30" width="5" height="4" rx="2"/></g></svg>
+        <h3>Desserts</h3>
+        <ul><li>Cookie dough</li><li>Chocolate brownie</li><li>Cheesecake</li><li>Ice cream tubs</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="club band" id="club">
+  <div class="wrap cgrid">
+    <div class="cl">
+      <h2>Join the Slice Club</h2>
+      <p>Free to join. Get 10% off your next order straight away, then members-only deals by email.</p>
+      <div class="memb" aria-hidden="true">
+        <div class="top"><span><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="#1d110e"/><path d="M9 11Q16 6 23 11L16 26Z" fill="#ffc94d"/><circle cx="14" cy="14" r="1.8" fill="#d4251c"/><circle cx="18.5" cy="16" r="1.8" fill="#d4251c"/><circle cx="16" cy="20.5" r="1.5" fill="#d4251c"/></svg>Pizza-Liciouss</span><span>Slice Club</span></div>
+        <div class="bot">
+          <div><div class="nm" id="cardName">Your name</div><div class="since">Member since <span id="since">today</span></div></div>
+          <svg viewBox="0 0 64 64"><path d="M10 14Q32 2 54 14L32 60Z" fill="#c9792f"/><path d="M14 19Q32 9 50 19L32 54Z" fill="#fff1c9"/><circle cx="26" cy="24" r="4.5" fill="#c43a2a"/><circle cx="38" cy="27" r="4.5" fill="#c43a2a"/><circle cx="32" cy="38" r="4" fill="#c43a2a"/></svg>
+        </div>
+      </div>
+      <ul class="perks">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffc94d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 12.6l-8 8a1.4 1.4 0 0 1-2 0L3 13V3h10l7.6 7.6a1.4 1.4 0 0 1 0 2z"/><circle cx="8" cy="8" r="1.6"/></svg><span><b>10% off</b> your next order as a welcome</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffc94d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21v-7h14v7M8 14v-3h8v3M12 11V8"/><path d="M12 3.5c1.2 1.2 1.2 2.5 0 3.5-1.2-1-1.2-2.3 0-3.5z"/></svg><span><b>A birthday treat</b> on us</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffc94d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span><b>Midweek deals</b> only members hear about</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#ffc94d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6L4 9"/><path d="M4 4v5h5"/></svg><span><b>Welcome-back offers</b> if it's been a while</span></li>
+      </ul>
+    </div>
+
+    <form class="panel" id="joinForm" novalidate>
+      <h3>Your details</h3>
+      <div class="fld"><label class="lab" for="fn">First name</label><input type="text" id="fn" autocomplete="given-name" maxlength="60" required></div>
+      <div class="fld"><label class="lab" for="em">Email</label><input type="email" id="em" autocomplete="email" maxlength="160" placeholder="you@example.com" required></div>
+      <div class="fld"><label class="lab" for="ph">Mobile <span class="opt">(optional)</span></label><input type="tel" id="ph" autocomplete="tel" maxlength="20"></div>
+      <div class="fld"><span class="lab" id="bdl">Birthday <span class="opt">(optional, for your treat)</span></span>
+        <div class="two" role="group" aria-labelledby="bdl">
+          <select id="bd" aria-label="Birthday day"><option value="">Day</option></select>
+          <select id="bm" aria-label="Birthday month"><option value="">Month</option></select>
+        </div>
+      </div>
+      <div class="fld"><span class="lab" id="favl">You usually order <span class="opt">(optional)</span></span>
+        <div class="chips" role="group" aria-labelledby="favl">
+          <label class="chip"><input type="checkbox" name="fav" value="Pizza"><span>Pizza</span></label>
+          <label class="chip"><input type="checkbox" name="fav" value="Burgers"><span>Burgers</span></label>
+          <label class="chip"><input type="checkbox" name="fav" value="Sides"><span>Sides</span></label>
+          <label class="chip"><input type="checkbox" name="fav" value="Desserts"><span>Desserts</span></label>
+        </div>
+      </div>
+      <input class="hp" type="text" id="hp" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="tick"><input type="checkbox" id="ok"><span id="okText">Yes, email me Pizza-Liciouss offers and news. I can unsubscribe at any time.</span></label>
+      <details><summary>How we use your details</summary><p>Pizza-Liciouss Ltd uses your name, email and any optional details only to send you offers and news from Pizza-Liciouss. We note when you tap Order on our site or in our emails, so we can send a welcome-back offer if it's been a while. We never sell or share your details. Every email has a one-click unsubscribe link, or call 01758 646332 to have your details deleted.</p></details>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn join" id="joinBtn" type="submit">Join and get 10% off</button>
+    </form>
+
+    <div class="panel done" id="done" hidden>
+      <svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="28" fill="#3aa152"/><path d="M17 29l7 7 15-16" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h3 id="doneTitle" tabindex="-1">You're in</h3>
+      <p id="doneMsg">Your welcome code is on its way.</p>
+      <p class="pv" id="pv" hidden>Preview mode: this sign-up wasn't saved. On the live site it joins the club list and the welcome email goes out straight away.</p>
+      <a class="btn btn-w order" href="https://pizza-liciousspwllheli.co.uk/order-now">Order now</a>
+    </div>
+  </div>
+</section>
+
+<section class="band find" id="find">
+  <div class="wrap fgrid">
+    <div class="fl">
+      <h2>Find us</h2>
+      <p class="addr">4 Lower Cardiff Road<br>Pwllheli LL53 5BY</p>
+      <p>Today's opening times show on the ordering page, along with delivery times to your address.</p>
+      <div class="acts">
+        <a class="btn btn-r" href="https://www.google.com/maps/search/?api=1&amp;query=Pizza-Liciouss%2C%204%20Lower%20Cardiff%20Road%2C%20Pwllheli%20LL53%205BY">Get directions</a>
+        <a class="btn btn-line" href="tel:01758646332">Call 01758 646332</a>
+      </div>
+    </div>
+    <div class="ocard">
+      <h3>Hungry now?</h3>
+      <p>Browse the full menu, check today's times and order for delivery in a few taps.</p>
+      <a class="btn btn-w order" href="https://pizza-liciousspwllheli.co.uk/order-now">Start your order</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band foot">
+  <div class="wrap fwrap">
+    <div>
+      <span class="brand">Pizza-Liciouss</span>
+      <p>Pizza-Liciouss Ltd, 4 Lower Cardiff Road, Pwllheli LL53 5BY<br>01758 646332</p>
+      <p>&copy; <span id="yr">2026</span> Pizza-Liciouss Ltd. Website by <a href="https://aiengineered.co.uk">AiEngineered</a></p>
+    </div>
+    <nav aria-label="Footer"><a href="#menu">Menu</a><a href="#club">Slice Club</a><a href="#find">Find us</a><a class="order" href="https://pizza-liciousspwllheli.co.uk/order-now">Order</a></nav>
+  </div>
+</footer>
+
+<div class="mbar"><a class="btn btn-r order" href="https://pizza-liciousspwllheli.co.uk/order-now">Order now</a><a class="btn btn-line" href="tel:01758646332" aria-label="Call 01758 646332">Call</a></div>
+
+<script src="config.js"></script>
+<script>
+{
+  /* Live settings come from config.js (see README). An empty clubApi means preview mode. */
+  const CFG = Object.assign({ orderUrl: 'https://pizza-liciousspwllheli.co.uk/order-now', clubApi: '' }, window.PL_CFG || {});
+
+  const store = {
+    get(k){ try { return localStorage.getItem(k); } catch(e){ return null; } },
+    set(k,v){ try { localStorage.setItem(k,v); } catch(e){} }
+  };
+
+  const setOrders = () => {
+    const t = store.get('pl_member');
+    const href = (CFG.clubApi && t) ? CFG.clubApi + '/go?m=' + encodeURIComponent(t) + '&src=site' : CFG.orderUrl;
+    document.querySelectorAll('a.order').forEach(a => { a.href = href; });
+  };
+  setOrders();
+
+  const now = new Date();
+  document.getElementById('yr').textContent = now.getFullYear();
+  document.getElementById('since').textContent = now.toLocaleDateString('en-GB', { month: 'short', year: 'numeric' });
+
+  const bd = document.getElementById('bd'), bm = document.getElementById('bm');
+  for (let i = 1; i <= 31; i++) bd.add(new Option(String(i), String(i)));
+  ['January','February','March','April','May','June','July','August','September','October','November','December']
+    .forEach((m, i) => bm.add(new Option(m, String(i + 1))));
+
+  const fn = document.getElementById('fn'), em = document.getElementById('em'), ph = document.getElementById('ph');
+  const ok = document.getElementById('ok'), hp = document.getElementById('hp'), err = document.getElementById('err');
+  const cardName = document.getElementById('cardName');
+  fn.addEventListener('input', () => { cardName.textContent = fn.value.trim() || 'Your name'; });
+
+  /* Pizza toppings, drawn once with a seeded random so the picture is the same every visit */
+  let seed = 11;
+  const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  const C = 300;
+  const place = (max, minD, taken, n) => {
+    const out = []; let tries = 0;
+    while (out.length < n && tries < 3000) {
+      tries++;
+      const a = rnd() * Math.PI * 2, r = Math.sqrt(rnd()) * max;
+      const x = C + Math.cos(a) * r, y = C + Math.sin(a) * r;
+      if (taken.concat(out).every(p => Math.hypot(p[0] - x, p[1] - y) > minD)) out.push([x, y]);
+    }
+    return out;
+  };
+  const f = v => v.toFixed(1);
+  const blob = (cx, cy, r) => {
+    const p = [];
+    for (let i = 0; i < 11; i++) { const a = i / 11 * Math.PI * 2, k = r * (.72 + rnd() * .5); p.push([cx + Math.cos(a) * k, cy + Math.sin(a) * k]); }
+    const mid = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+    const s = mid(p[p.length - 1], p[0]);
+    let d = 'M' + f(s[0]) + ' ' + f(s[1]);
+    p.forEach((q, i) => { const n = mid(q, p[(i + 1) % p.length]); d += 'Q' + f(q[0]) + ' ' + f(q[1]) + ' ' + f(n[0]) + ' ' + f(n[1]); });
+    return d + 'Z';
+  };
+  let burn = '';
+  for (let i = 0; i < 28; i++) {
+    const a = rnd() * Math.PI * 2, r = 234 + rnd() * 10;
+    burn += '<ellipse cx="' + f(C + Math.cos(a) * r) + '" cy="' + f(C + Math.sin(a) * r) + '" rx="' + f(4 + rnd() * 8) + '" ry="' + f(2 + rnd() * 2.5) + '" transform="rotate(' + f(a * 180 / Math.PI + 90) + ' ' + f(C + Math.cos(a) * r) + ' ' + f(C + Math.sin(a) * r) + ')" fill="#8b4519" opacity=".4"/>';
+  }
+  document.getElementById('burn').innerHTML = burn;
+  let tops = '';
+  place(150, 64, [], 10).forEach(([x, y]) => {
+    const r = 42 + rnd() * 20;
+    tops += '<path d="' + blob(x, y, r) + '" fill="#ffd57c"/><path d="' + blob(x - 7, y - 8, r * .5) + '" fill="#ffe8b4"/>';
+  });
+  const pep = place(180, 60, [], 11);
+  pep.forEach(([x, y]) => {
+    const r = 23 + rnd() * 5;
+    tops += '<circle cx="' + f(x + 3) + '" cy="' + f(y + 4) + '" r="' + f(r) + '" fill="#5e0a06" opacity=".35"/>'
+      + '<circle cx="' + f(x) + '" cy="' + f(y) + '" r="' + f(r) + '" fill="#a8231a"/>'
+      + '<circle cx="' + f(x) + '" cy="' + f(y) + '" r="' + f(r - 4) + '" fill="#c43a2a"/>'
+      + '<circle cx="' + f(x + r * .3) + '" cy="' + f(y + r * .2) + '" r="2.6" fill="#8a1a12"/>'
+      + '<circle cx="' + f(x - r * .2) + '" cy="' + f(y + r * .4) + '" r="2.2" fill="#8a1a12"/>'
+      + '<ellipse cx="' + f(x - r * .35) + '" cy="' + f(y - r * .42) + '" rx="' + f(r * .36) + '" ry="' + f(r * .16) + '" transform="rotate(-30 ' + f(x - r * .35) + ' ' + f(y - r * .42) + ')" fill="#ffd9c8" opacity=".35"/>';
+  });
+  const basil = place(175, 44, pep, 8);
+  basil.forEach(([x, y]) => {
+    tops += '<g transform="translate(' + f(x) + ' ' + f(y) + ') rotate(' + f(rnd() * 360) + ') scale(' + f(.9 + rnd() * .5) + ')"><path d="M0-16C10-9 10 9 0 16C-10 9-10-9 0-16Z" fill="#2f8a3c"/><path d="M0-13V13" stroke="#6cc070" stroke-width="1.4"/></g>';
+  });
+  place(185, 34, pep.concat(basil), 7).forEach(([x, y]) => {
+    tops += '<circle cx="' + f(x) + '" cy="' + f(y) + '" r="8" fill="none" stroke="#2b1b15" stroke-width="5"/>';
+  });
+  document.getElementById('tops').innerHTML = tops;
+
+  /* Slice Club sign-up */
+  const form = document.getElementById('joinForm'), done = document.getElementById('done'), btn = document.getElementById('joinBtn');
+  const emailOk = v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+  const fail = (msg, el) => { err.textContent = msg; if (el) { el.setAttribute('aria-invalid', 'true'); el.focus(); } };
+  [fn, em].forEach(el => el.addEventListener('input', () => el.removeAttribute('aria-invalid')));
+
+  const showDone = (name, email, existing, preview) => {
+    form.hidden = true; done.hidden = false;
+    document.getElementById('doneTitle').textContent = existing ? 'Welcome back, ' + name : "You're in, " + name;
+    document.getElementById('doneMsg').textContent = existing
+      ? "You're already a Slice Club member, so your offers will keep coming to " + email + '.'
+      : 'Your 10% welcome code is on its way to ' + email + ". If it isn't there in a few minutes, check your spam folder.";
+    document.getElementById('pv').hidden = !preview;
+    document.getElementById('doneTitle').focus();
+  };
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    err.textContent = '';
+    const name = fn.value.trim(), email = em.value.trim().toLowerCase();
+    if (!name) return fail('Please add your first name.', fn);
+    if (!emailOk(email)) return fail('Please check your email address.', em);
+    if (!ok.checked) return fail('Tick the box so we can email you your offers.', ok);
+    const payload = {
+      first_name: name, email, phone: ph.value.trim() || null,
+      birthday_day: bd.value ? Number(bd.value) : null,
+      birthday_month: bm.value ? Number(bm.value) : null,
+      favourites: [...form.querySelectorAll('input[name=fav]:checked')].map(i => i.value),
+      consent: true, consent_text: document.getElementById('okText').textContent,
+      company: hp.value
+    };
+    if (!CFG.clubApi) { showDone(name, email, false, true); return; }
+    btn.disabled = true; btn.textContent = 'Joining…';
+    try {
+      const r = await fetch(CFG.clubApi + '/join', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload) });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(j.error || 'Something went wrong. Please try again.');
+      if (j.token) store.set('pl_member', j.token);
+      setOrders();
+      showDone(name, email, !!j.existing, false);
+    } catch (x) {
+      fail(x.message || 'Something went wrong. Please try again.');
+    } finally {
+      btn.disabled = false; btn.textContent = 'Join and get 10% off';
+    }
+  });
+}
+</script>
+</body>
+</html>

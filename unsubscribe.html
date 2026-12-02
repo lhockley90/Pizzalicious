@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Slice Club unsubscribe</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fcf3ef,#140b09);--ink:light-dark(#1d1210,#fbeee6);--mute:light-dark(#6e5952,#c4ada3);--card:light-dark(#ffffff,#1e120f);--line:light-dark(#ecdcd5,#3b2721)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100svh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;padding:24px 16px}
+.box{width:100%;max-width:520px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(24px,5vw,40px)}
+.brand{display:inline-block;background:#d4251c;color:#fff;font-weight:900;font-stretch:118%;text-decoration:none;padding:6px 14px;border-radius:999px;font-size:14px}
+h1{margin:22px 0 10px;font-size:clamp(30px,6vw,40px);line-height:1.05;letter-spacing:-.02em;font-stretch:118%;font-weight:850}
+p{margin:0;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;margin-top:24px;border-radius:999px;border:0;background:#d4251c;color:#fff;font:inherit;font-weight:800;cursor:pointer}
+.btn[disabled]{opacity:.6;cursor:progress}
+.btn:focus-visible,a:focus-visible{outline:3px solid #ffc94d;outline-offset:3px}
+.back{display:block;margin-top:18px;color:var(--ink);font-size:14px}
+</style>
+</head>
+<body>
+<main class="box">
+  <a class="brand" href="./">Pizza-Liciouss</a>
+  <h1 id="h" tabindex="-1">Leave the Slice Club?</h1>
+  <p id="msg">You'll stop getting offer emails from Pizza-Liciouss. You can rejoin any time on our website.</p>
+  <button class="btn" id="go" type="button">Unsubscribe me</button>
+  <a class="back" href="./">Back to the website</a>
+</main>
+<script src="config.js"></script>
+<script>
+{
+  const CFG = Object.assign({ clubApi: '' }, window.PL_CFG || {});
+  const t = new URLSearchParams(location.search).get('t') || '';
+  const h = document.getElementById('h'), msg = document.getElementById('msg'), btn = document.getElementById('go');
+  const finish = (title, text) => { h.textContent = title; msg.textContent = text; btn.hidden = true; h.focus(); };
+  if (!/^[0-9a-f-]{36}$/i.test(t) || !CFG.clubApi) {
+    finish("This link isn't complete", "Call us on 01758 646332 and we'll take you off the list straight away.");
+  }
+  btn.addEventListener('click', async () => {
+    btn.disabled = true; btn.textContent = 'One moment…';
+    try {
+      const r = await fetch(CFG.clubApi + '/unsubscribe?t=' + encodeURIComponent(t), { method: 'POST' });
+      if (!r.ok) throw new Error();
+      finish("You're unsubscribed", "Sorry to see you go. You won't get any more Slice Club emails. Fancy a pizza anyway? You can still order online.");
+    } catch (e) {
+      btn.disabled = false; btn.textContent = 'Unsubscribe me';
+      msg.textContent = "That didn't work just now. Try again, or call 01758 646332 and we'll remove you.";
+    }
+  });
+}
+</script>
+</body>
+</html>
